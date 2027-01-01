@@ -29,3 +29,5 @@ jobs:
           path: hospitality-3d
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Trigger Pages deployment after repository Pages configuration.
